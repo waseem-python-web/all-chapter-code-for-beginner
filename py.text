@@ -1,0 +1,106 @@
+# پائتھن پریکٹس سوالات — بیگنر سے پرو لیول (آسان اردو)
+
+یہاں **۷۰ پریکٹس سوالات** دیے گئے ہیں جو آسان سے مشکل کی ترتیب میں ہیں۔
+ہر سوال کا مقصد یہ ہے کہ تم خود کوڈ لکھو، اسے چلاؤ اور مسئلہ حل کرو۔
+اگر کسی سوال میں مشکل ہو تو بعد میں حل دیکھ سکتے ہو یا مجھ سے پوچھ سکتے ہو۔
+
+---
+
+## 🟢 بیگنر لیول (سوال 1–20)
+
+1. ایسا پروگرام لکھو جو `Hello, World!` اسکرین پر دکھائے۔
+2. صارف سے نام لے کر `Hello, نام` دکھاؤ۔
+3. دو نمبرز لے کر جمع، تفریق، ضرب اور تقسیم کرو۔
+4. ایک نمبر لے کر بتاؤ کہ وہ جفت ہے یا طاق۔
+5. 1 سے 10 تک نمبر پرنٹ کرو۔
+6. صارف سے 5 نمبرز لے کر ان کی اوسط نکالو۔
+7. ایک سٹرنگ لے کر اسے الٹا (reverse) دکھاؤ۔
+8. سٹرنگ میں حرف `a` کتنی بار ہے گنو۔
+9. لسٹ سے ڈپلیکیٹ چیزیں ختم کرو۔
+10. 1 سے N تک فیکٹوریل نکالنے والا فنکشن لکھو۔
+11. پروگرام لکھو جو پرائم نمبر چیک کرے۔
+12. Fibonacci سیریز کے پہلے N نمبرز دکھاؤ۔
+13. لسٹ میں سب سے بڑا اور سب سے چھوٹا نمبر نکالو۔
+14. لسٹ کو بڑھتی اور گھٹتی ترتیب میں sort کرو۔
+15. چیک کرو کہ دیا گیا لفظ palindrome ہے یا نہیں۔
+16. دو سٹرنگ ملا کر unique حروف دکھاؤ۔
+17. تاریخِ پیدائش لے کر عمر نکالو۔
+18. سادہ calculator بناؤ جس میں user choice دے۔
+19. لسٹ سے تمام even نمبرز نکال کر نئی لسٹ بناؤ۔
+20. `data.txt` فائل پڑھ کر کل الفاظ گنو۔
+
+---
+
+## 🟡 آسان انٹرمیڈیٹ (سوال 21–40)
+
+21. CSV فائل پڑھ کر ہر قطار کا مجموعہ نکالو اور فائل میں لکھو۔
+22. الفاظ کی گنتی کر کے top 5 دکھاؤ۔
+23. password مضبوط ہے یا نہیں چیک کرنے والا پروگرام لکھو۔
+24. tuples کی لسٹ کو key کے حساب سے sort کرو۔
+25. دو strings میں common pattern تلاش کرنے والا فنکشن بناؤ۔
+26. ویب پیج سے title نکالنے والا پروگرام لکھو۔
+27. سادہ timer یا stopwatch بناؤ۔
+28. JSON فائل پڑھ کر خاص value نکالو۔
+29. divide by zero error handle کرنے والا پروگرام لکھو۔
+30. CLI output کو خوبصورت formatting کے ساتھ دکھاؤ۔
+31. لسٹ میں duplicates کی گنتی dictionary میں رکھو۔
+32. لمبی سٹرنگ کو N حروف کے بعد لائن break کرو۔
+33. URL short کرنے کے لیے mapping پروگرام بناؤ۔
+34. تصویر کا سائز تبدیل کرنے والا script لکھو۔
+35. log file سے خاص لائنیں filter کرو۔
+36. random password generator بناؤ۔
+37. unit converter (km↔miles وغیرہ) بناؤ۔
+38. دو text فائلوں کا فرق دکھاؤ۔
+39. Tic-Tac-Toe گیم بناؤ۔
+40. recursion سے digits کا sum اور reverse نکالو۔
+
+---
+
+## 🔵 انٹرمیڈیٹ (سوال 41–55)
+
+41. `BankAccount` کلاس بناؤ جس میں deposit اور withdraw ہوں۔
+42. inheritance دکھانے کیلئے مزید account classes بناؤ۔
+43. decorator سے فنکشن کا execution time معلوم کرو۔
+44. اپنا context manager خود بناؤ۔
+45. public API سے data لے کر JSON parse کرو۔
+46. multi-file project بنا کر modules استعمال کرو۔
+47. فنکشن کیلئے unit tests لکھو۔
+48. sqlite database بنا کر CRUD کرو۔
+49. ویب scraper بنا کر headlines CSV میں محفوظ کرو۔
+50. argparse سے CLI tool بناؤ۔
+51. threading یا multiprocessing کی مثال بناؤ۔
+52. logging استعمال کر کے logs محفوظ کرو۔
+53. regex سے emails یا نمبرز نکالو۔
+54. تصاویر سے thumbnails خودکار بناؤ۔
+55. CSV data clean کر کے duplicates ختم کرو۔
+
+---
+
+## ⚫ ایڈوانس (سوال 56–70)
+
+56. Flask سے CRUD ویب ایپ بناؤ۔
+57. REST API بنا کر JSON response دو۔
+58. login/logout authentication بناؤ۔
+59. async requests کی مثال بناؤ۔
+60. سادہ ML pipeline بنا کر prediction کرو۔
+61. IP range scan کر کے open ports بتاؤ۔
+62. password testing simulation بناؤ (صرف تعلیمی مقصد کیلئے)۔
+63. rule-based chatbot بناؤ۔
+64. اپنے Flask app کیلئے Dockerfile لکھو۔
+65. automation script بناؤ جو روزانہ report بھیجے۔
+66. JWT authentication implement کرو۔
+67. mini CI script لکھو جو tests چلائے۔
+68. basic packet sniffer بناؤ (تعلیمی مقصد)۔
+69. ethical web scraper بناؤ جو robots.txt follow کرے۔
+70. مکمل project بناؤ (frontend + backend + database)۔
+
+---
+
+## آخر میں ہدایات
+
+• ہر سوال حل کر کے GitHub پر رکھو۔
+• مشکل ہو تو اپنا کوڈ شیئر کرو۔
+• روزانہ 1–2 سوال حل کرو۔
+• پروجیکٹس میں چھوٹے چھوٹے commits کرو اور کوڈ بہتر بناتے رہو۔
+
+اگر چاہو تو بتاؤ کون سا سوال نمبر سے شروع کرنا ہے — میں اس کا حل یا hints دے دوں گا۔
